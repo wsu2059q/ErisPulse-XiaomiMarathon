@@ -1201,6 +1201,8 @@ class XiaomiMarathonGame:
 
 # 游戏入口点
 class Main:
+    min_sdk_version = "2.10.0"
+
     def __init__(self, sdk):
         self.sdk = sdk
         self.logger = sdk.logger
